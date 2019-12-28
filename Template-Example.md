@@ -1,3 +1,4 @@
+```js
 const files = {
   'Javascript Log': (name, query) => {
     return `console.log('${name}: ${JSON.stringify(query)}')`
@@ -52,3 +53,4 @@ function toCamel(str, c = true) {
 }
 
 module.exports = { files, folders }
+```
