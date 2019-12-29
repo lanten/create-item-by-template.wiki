@@ -42,7 +42,7 @@ const folders = {
 }
 
 /**
- * Dashed to Camel
+ * Hyphen to Camel
  * @param {String} str
  * @param {Boolean} c Initial capital
  */
